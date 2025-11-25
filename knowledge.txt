@@ -1,0 +1,10 @@
+Retrieval-Augmented Generation (RAG) is a technique that improves the accuracy of language models by giving them access to external knowledge. 
+Instead of relying only on the model's internal memory, RAG retrieves relevant information from a database using embeddings.
+
+The RAG pipeline includes:
+1. Embedding text into vectors.
+2. Storing vectors in a vector database like pgvector.
+3. Retrieving the most relevant chunks based on user queries.
+4. Using a language model to generate the final answer from retrieved content.
+
+RAG is useful for chatbots, question answering, documentation search, and domain-specific assistants.
